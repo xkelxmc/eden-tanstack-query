@@ -38,14 +38,14 @@
 	},
 	"devDependencies": {
 		"@tailwindcss/vite": "4.3.3",
-		"@types/node": "26.6.5",
-		"@types/react": "19.3.0",
+		"@types/node": "26.6.11",
+		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
-		"@vitejs/plugin-react": "6.1.2",
-		"concurrently": "10.0.6",
+		"@vitejs/plugin-react": "6.3.1",
+		"concurrently": "10.1.0",
 		"prisma": "7.10.1",
 		"prismabox": "1.1.26",
 		"typescript": "7.0.2",
-		"vite": "8.3.5"
+		"vite": "8.4.2"
 	}
 }
