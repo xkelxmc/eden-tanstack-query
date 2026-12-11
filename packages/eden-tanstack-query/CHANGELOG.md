@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.2] - 2026-12-11
+
+### Maintenance
+
+- Refresh framework, toolchain, docs, UI, and transitive dependencies across the workspace, resolving 23 npm advisories including Next.js, Astro, `cross-spawn`, `ws`, `hono`, `@hono/node-server`, and `minimatch` ([#72](https://github.com/xkelxmc/eden-tanstack-query/pull/72), [#73](https://github.com/xkelxmc/eden-tanstack-query/pull/73), [#74](https://github.com/xkelxmc/eden-tanstack-query/pull/74), [#75](https://github.com/xkelxmc/eden-tanstack-query/pull/75)).
+- Build and test with Bun 1.4.5, Biome 2.6.10, Vite 8.4.2, Vitest 5.1.2, React 19.3.1, TanStack Query 5.108.7, and Elysia 1.4.32.
+
+The public API, query-key format, and peer dependency requirements are unchanged. Consumers do not need to reset persisted caches or change their code.
+
 ## [0.5.1] - 2026-10-26
 
 ### Maintenance

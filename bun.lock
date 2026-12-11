@@ -206,7 +206,7 @@
     },
     "packages/eden-tanstack-query": {
       "name": "eden-tanstack-react-query",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "devDependencies": {
         "@elysiajs/eden": "1.4.9",
         "@happy-dom/global-registrator": "21.0.4",
